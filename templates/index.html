@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Вход</title>
+    <link rel="stylesheet" href="../admin.css">
+</head>
+<body class="enter-style" style="background-color: #FFF9EE;">
+    <div class="style-align">
+        <img src="../sanat-images/logo.svg" style="width: 350px; height: 105px;">
+        <p class="color-dark font-size16 font-unbounded-regular">Администратор</p>
+    </div>
+    <form class="enter-card" action="/includes/enter.php" method="POST">
+        <div class="input-group">
+            <label class="color-blue font-size-12 font-unbounded-medium" id="label-login" style="font-size: 12px;">Логин</label>
+            <input type="text" name="login" class="input-field font-size-16 font-unbounded-regular" placeholder="Введите логин" autocomplete="username">
+        </div>
+        <div class="input-group">
+            <label class="color-blue font-size-12 font-unbounded-medium" id="label-password" style="font-size: 12px;">Пароль</label>
+            <input type="password" name="password" class="input-field font-size16 font-unbounded-regular" placeholder="Введите пароль" autocomplete="current-password">
+        </div>
+        <button type="submit" class="enter-btn color-beige font-unbounded-regular font-size16">Войти</button>
+    </form>
+
+</body>
+</html>

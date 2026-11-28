@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="style-mainPage">
+    <div class="admin-menu">
+        <div class="style-align">
+            <img src="../sanat-images/logo.svg" style="width: 230px; height: 70px;">
+            <p class="color-dark font-size14 font-unbounded-regular">Администратор</p>
+        </div>
+        <div class="adminMenu-sections">
+            <a class="color-dark font-unbounded-regular font-size18 admin-btn">МЕНЮ</a>
+            <a class="color-dark font-unbounded-regular font-size18 admin-btn">ГЛАВНАЯ</a>
+            <a class="color-dark font-unbounded-regular font-size18 admin-btn">О САНАТОРИИ</a>
+            <a class="color-dark font-unbounded-regular font-size18 admin-btn">ВРАЧИ</a>
+            <a class="color-dark font-unbounded-regular font-size18 admin-btn">ПРОЖИВАНИЕ</a>
+            <a class="color-dark font-unbounded-regular font-size18 admin-btn">ПРОЦЕДУРЫ</a>
+            <a class="color-dark font-unbounded-regular font-size18 admin-btn">СПА-ПРОЦЕДУРЫ</a>
+            <a class="color-dark font-unbounded-regular font-size18 admin-btn">КОНТАКТЫ</a>
+        </div>
+    </div>
+    <div class="work-space">
+        <div class="inside-workSpace" id="menu-show" style="display: flex;">
+            <div>
+                <p class="color-green font-unbounded-regular font-size36">МЕНЮ</p>
+                <p class="color-dark font-size14 font-unbounded-regular">Просмотр</p>
+            </div>
+            <div class="table-container">
+                <table class="admin-table font-unbounded-regular font-size16 color-dark">
+                    <thead>
+                    <tr class="font-unbounded-regular">
+                        <th>ID</th>
+                        <th>Название</th>
+                        <th>Ссылка</th>
+                        <th>Порядковый номер</th>
+                        <th>Видимость</th>
+                        <th>Действия</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Главная</td>
+                        <td>/</td>
+                        <td>1</td>
+                        <td>1</td>
+                        <td class="actions">
+                            <button class="action-btn edit"><img src="../sanat-images/adminPanel-editIcon.svg"></button>
+                            <button class="action-btn delete"><img src="../sanat-images/adminPanel-deleteIcon.svg">️</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>О санатории</td>
+                        <td>/about/</td>
+                        <td>2</td>
+                        <td>1</td>
+                        <td class="actions">
+                            <button class="action-btn edit"><img src="../sanat-images/adminPanel-editIcon.svg"></button>
+                            <button class="action-btn delete"><img src="../sanat-images/adminPanel-deleteIcon.svg">️</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Врачи</td>
+                        <td>/doctors/</td>
+                        <td>3</td>
+                        <td>1</td>
+                        <td class="actions">
+                            <button class="action-btn edit"><img src="../sanat-images/adminPanel-editIcon.svg"></button>
+                            <button class="action-btn delete"><img src="../sanat-images/adminPanel-deleteIcon.svg">️</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Проживание</td>
+                        <td>/living-rooms/</td>
+                        <td>4</td>
+                        <td>1</td>
+                        <td class="actions">
+                            <button class="action-btn edit"><img src="../sanat-images/adminPanel-editIcon.svg"></button>
+                            <button class="action-btn delete"><img src="../sanat-images/adminPanel-deleteIcon.svg">️</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Контакты</td>
+                        <td>/contacts/</td>
+                        <td>5</td>
+                        <td>1</td>
+                        <td class="actions">
+                            <button class="action-btn edit"><img src="../sanat-images/adminPanel-editIcon.svg"></button>
+                            <button class="action-btn delete"><img src="../sanat-images/adminPanel-deleteIcon.svg">️</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Контакты</td>
+                        <td>/contacts/</td>
+                        <td>5</td>
+                        <td>1</td>
+                        <td class="actions">
+                            <button class="action-btn edit"><img src="../sanat-images/adminPanel-editIcon.svg"></button>
+                            <button class="action-btn delete"><img src="../sanat-images/adminPanel-deleteIcon.svg">️</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Контакты</td>
+                        <td>/contacts/</td>
+                        <td>5</td>
+                        <td>1</td>
+                        <td class="actions">
+                            <button class="action-btn edit"><img src="../sanat-images/adminPanel-editIcon.svg"></button>
+                            <button class="action-btn delete"><img src="../sanat-images/adminPanel-deleteIcon.svg">️</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Контакты</td>
+                        <td>/contacts/</td>
+                        <td>5</td>
+                        <td>1</td>
+                        <td class="actions">
+                            <button class="action-btn edit"><img src="../sanat-images/adminPanel-editIcon.svg"></button>
+                            <button class="action-btn delete"><img src="../sanat-images/adminPanel-deleteIcon.svg">️</button>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="button-place">
+                <button class="font-size18 font-unbounded-regular editSave-btn">Добавить запись</button>
+            </div>
+        </div>
+        <div class="inside-workSpace" id="menu-editing" style="display: none;">
+            <div>
+                <p class="color-green font-unbounded-regular font-size36">МЕНЮ</p>
+                <p class="color-dark font-size14 font-unbounded-regular">Редактирование</p>
+            </div>
+            <form action="add-menuItem.php" method="POST">
+                <div class="input-space">
+                    <div style="display: flex; flex-direction: row; gap: 50px; align-items: center;">
+                        <label class="color-dark font-size-16 font-unbounded-regular" style="width: 195px;">Название</label>
+                        <input type="text" name="name" class="input-field font-size-16 font-unbounded-regular" autocomplete="username">
+                    </div>
+                </div>
+                <div class="input-space">
+                    <div style="display: flex; flex-direction: row; gap: 50px; align-items: center;">
+                        <label class="color-dark font-size-16 font-unbounded-regular" style="width: 195px;">Ссылка</label>
+                        <input type="text" name="link" class="input-field font-size-16 font-unbounded-regular" autocomplete="username">
+                    </div>
+                </div>
+                <div class="input-space">
+                    <div style="display: flex; flex-direction: row; gap: 50px; align-items: center;">
+                        <label class="color-dark font-size-16 font-unbounded-regular" style="width: 195px;">Порядковый номер</label>
+                        <input type="text" name="number" class="input-field font-size-16 font-unbounded-regular" autocomplete="username">
+                    </div>
+                </div>
+                <div class="input-space">
+                    <div style="display: flex; flex-direction: row; gap: 50px; align-items: center;">
+                        <label class="color-dark font-size-16 font-unbounded-regular" style="width: 195px;">Видимость</label>
+                        <select name="visible" class="input-field font-size-16 font-unbounded-regular" style="cursor: pointer;">
+                            <option value="1">Видимый</option>
+                            <option value="0">Невидимый</option>
+                        </select>
+                    </div>
+                </div>
+            </form>
+            <div class="button-place">
+                <button type="submit" class="font-size18 font-unbounded-regular editSave-btn">Сохранить</button>
+            </div>
+        </div>
+        <div class="inside-workSpace" id="edit-pageText" style="display: none;">
+            <div>
+                <p class="color-green font-unbounded-regular font-size36">О САНАТОРИИ</p>
+                <p class="color-dark font-size14 font-unbounded-regular">Редактирование</p>
+            </div>
+            <div style="height: 100%;">
+                <textarea class="color-dark font-size16 font-unbounded-regular style-textarea"></textarea>
+            </div>
+            <div class="button-place">
+                <button class="font-size18 font-unbounded-regular editSave-btn">Сохранить</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+</html>
